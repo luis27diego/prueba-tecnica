@@ -1,0 +1,347 @@
+ticket_id,cliente_id,Buy Date,Buy Hour,shop_name,Sexo,Nro Adultos,Nro Niños,Mascota,Generación,Tipo de Hogar,Ciudad
+2534466,"1,02E+08",20/12/2021,18:08:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2544312,"1,02E+06",21/12/2021,9:35:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2547282,"1,04E+06",21/12/2021,13:12:00,COTO,Mujer,2,0,Perro,Millenials,parejas,Buenos Aires
+2549184,"1,14E+06",21/12/2021,13:38:00,CARREFOUR,Hombre,2,0,0,Millenials,parejas,Parana
+2550015,1063748,21/12/2021,15:52:00,CARREFOUR,Hombre,2,2,Perro,GeneraciónX,familias,Olavarria
+2550219,"1,02E+08",21/12/2021,10:45:00,CARREFOUR,Mujer,2,0,Gato,GeneraciónX,parejas,Buenos Aires
+2551380,"1,02E+08",21/12/2021,14:14:00,CARREFOUR,Hombre,1,1,Gato,Millenials,solteros con hijos,General San Martin
+2552835,1051893,21/12/2021,18:25:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,La Plata
+2553657,"1,02E+08",21/12/2021,0:00:00,CARREFOUR,Mujer,1,0,0,Baby Boomers,solteros,El Challao
+2561310,1053346,22/12/2021,3:00:00,CARREFOUR,Hombre,1,0,Gato,Millenials,solteros,La Plata
+2565174,"1,05E+06",22/12/2021,12:15:00,CARREFOUR,Hombre,1,0,Otros,Millenials,solteros,El Palomar
+2567283,"1,02E+08",22/12/2021,13:19:00,CARREFOUR,Mujer,2,0,Gato,GeneraciónZ,parejas,Bahia Blanca
+2568063,"1,18E+06",22/12/2021,13:18:00,CARREFOUR,Mujer,3,1,Gato,GeneraciónX,familias,Matheu
+2568543,"1,02E+06",22/12/2021,13:19:00,CARREFOUR,Hombre,3,1,Gato,Millenials,familias,Matheu
+2571177,1064202,21/12/2021,21:30:00,CARREFOUR,Hombre,1,0,0,Millenials,solteros,Mariano Acosta
+2571819,"1,16E+06",22/12/2021,17:51:00,CARREFOUR,Mujer,1,0,0,GeneraciónZ,solteros,Buenos Aires
+2572434,1146562,22/12/2021,16:30:00,COTO,Mujer,2,4,Perro,Millenials,familias numerosas,Lomas De Zamora
+2573499,"1,02E+08",22/12/2021,19:07:00,WALMART,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2573562,1131102,22/12/2021,19:20:00,CARREFOUR,Hombre,2,1,0,Millenials,familias,Buenos Aires
+2576622,"1,02E+08",22/12/2021,21:54:00,CHANGOMAS,Hombre,2,0,Perro,Millenials,parejas,Viedma
+2577417,"1,02E+08",22/12/2021,18:10:00,CARREFOUR,Mujer,1,2,Otros,Millenials,solteros con hijos,Bahia Blanca
+2577891,"1,02E+08",22/12/2021,21:02:00,COTO,Mujer,1,1,Gato,Baby Boomers,solteros con hijos,Merlo
+2577930,1136779,22/12/2021,21:59:00,CHANGOMAS,No binarie,1,0,Gato,GeneraciónZ,solteros,Sauce Pinto
+2578971,"1,04E+06",22/12/2021,23:43:00,CARREFOUR,Hombre,1,0,0,Millenials,solteros,Remedios De Escalada
+2580807,"1,07E+06",22/12/2021,13:43:00,COTO,Mujer,2,0,Gato,GeneraciónX,parejas,Buenos Aires
+2581842,"1,11E+06",23/12/2021,9:12:00,CARREFOUR,Mujer,2,0,Perro,Millenials,parejas,Avellaneda
+2590260,"1,02E+08",22/12/2021,8:30:00,CHANGOMAS,Mujer,1,0,0,GeneraciónX,solteros,Buenos Aires
+2592768,"1,02E+08",23/12/2021,18:40:00,COTO,Mujer,1,0,0,Millenials,solteros,Nordelta
+2594352,"1,02E+08",23/12/2021,17:41:00,CHANGOMAS,Mujer,1,0,0,Millenials,solteros,Corrientes
+2594889,"1,02E+06",23/12/2021,20:05:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2597070,"1,16E+06",23/12/2021,20:42:00,CARREFOUR,Mujer,1,0,0,GeneraciónZ,solteros,Buenos Aires
+2600208,"1,02E+08",24/12/2021,0:06:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2600274,"1,02E+08",24/12/2021,0:04:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2600301,"1,02E+08",24/12/2021,0:00:00,CARREFOUR,Hombre,1,2,0,Baby Boomers,solteros con hijos,Buenos Aires
+2601693,"1,02E+08",23/12/2021,21:24:00,CARREFOUR,Mujer,5,0,Perro,GeneraciónX,3 o más adultos,Parana
+2602335,"1,08E+06",24/12/2021,9:14:00,CARREFOUR,Mujer,2,0,Gato,Millenials,parejas,Puerto Madryn
+2603142,"1,14E+06",22/12/2021,14:04:00,CARREFOUR,Mujer,2,0,Perro,Millenials,parejas,San Salvador De Jujuy
+2608197,"1,12E+06",24/12/2021,12:21:00,COTO,Hombre,4,0,Perro,GeneraciónZ,3 o más adultos,Neuquen
+2609598,"1,02E+08",23/12/2021,15:40:00,CARREFOUR,Mujer,2,0,Perro,GeneraciónZ,parejas,Rio Gallegos
+2618628,"1,05E+06",23/12/2021,13:25:00,CARREFOUR,Hombre,1,0,Otros,Millenials,solteros,El Palomar
+2618748,"1,02E+08",24/12/2021,12:13:00,CARREFOUR,Mujer,2,0,0,Millenials,parejas,Florida
+2626005,"1,02E+08",26/12/2021,13:24:00,CARREFOUR,Mujer,1,1,Gato,Baby Boomers,solteros con hijos,Merlo
+2627724,"1,07E+06",26/12/2021,15:20:00,CHANGOMAS,Mujer,2,0,Gato,Millenials,parejas,Cordoba
+2628924,"1,02E+08",26/12/2021,12:59:00,CARREFOUR,Mujer,1,0,Gato,GeneraciónX,solteros,Buenos Aires
+2629011,"1,02E+08",25/12/2021,0:00:00,CARREFOUR,Mujer,1,0,Gato,GeneraciónX,solteros,Buenos Aires
+2635878,"1,02E+08",26/12/2021,21:01:00,CHANGOMAS,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2642709,1165023,27/12/2021,15:38:00,CARREFOUR,Hombre,1,0,Gato,GeneraciónX,solteros,Mar De Ajo
+2647023,"1,02E+08",27/12/2021,18:00:00,CARREFOUR,Mujer,2,2,0,Millenials,familias,San Fernando
+2647848,"1,02E+08",27/12/2021,20:06:00,CARREFOUR,Mujer,1,0,Perro,Millenials,solteros,Venado Tuerto
+2649480,"1,02E+08",27/12/2021,21:11:00,COTO,Hombre,1,0,0,Millenials,solteros,Buenos Aires
+2657578,"1,08E+06",28/12/2021,12:29:00,CARREFOUR,Mujer,2,0,Gato,Millenials,parejas,Llavallol
+2659639,"1,08E+06",28/12/2021,12:07:00,CARREFOUR,Mujer,4,1,Otros,GeneraciónX,familias,Tablada
+2660005,1090338,28/12/2021,12:03:00,COTO,Hombre,2,1,0,Millenials,familias,Rosario
+2663491,"1,02E+08",28/12/2021,16:57:00,CHANGOMAS,Hombre,1,0,0,GeneraciónX,solteros,San Fdo Del Valle De Catamarca
+2664268,"1,02E+08",21/12/2007,17:03:00,COTO,Mujer,2,1,Gato,Millenials,familias,Buenos Aires
+2667262,"1,02E+06",28/12/2021,20:07:00,CARREFOUR,Mujer,2,0,Perro,GeneraciónX,parejas,Longchamps
+2667733,1135034,26/12/2021,20:49:00,CARREFOUR,Hombre,2,0,0,Millenials,parejas,Parana
+2669149,"1,02E+08",28/12/2021,22:04:00,CARREFOUR,Mujer,2,0,0,Millenials,parejas,Buenos Aires
+2669173,"1,14E+06",28/12/2021,20:28:00,CHANGOMAS,Mujer,1,0,Gato,Baby Boomers,solteros,Sauce Pinto
+2683636,"1,02E+08",29/12/2021,16:16:00,WALMART,Hombre,1,0,0,GeneraciónX,solteros,Bahia Blanca
+2684239,1176884,29/12/2021,18:11:00,CARREFOUR,Hombre,3,0,Perro,Millenials,3 o más adultos,Lozano
+2701531,"1,02E+08",30/12/2021,12:40:00,CARREFOUR,Mujer,2,2,Perro,Baby Boomers,familias,Manuel B Gonnet
+2701612,"1,02E+08",30/12/2021,12:35:00,CARREFOUR,Hombre,1,0,0,GeneraciónZ,solteros,City Bell
+2702095,"1,02E+08",30/12/2021,12:29:00,CARREFOUR,Hombre,2,1,Gato,Baby Boomers,familias,Merlo
+2707333,"1,07E+06",30/12/2021,12:39:00,COTO,Mujer,2,0,Gato,GeneraciónX,parejas,Buenos Aires
+2709913,"1,02E+08",30/12/2021,17:30:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,Corrientes
+2709919,"1,02E+08",30/12/2021,15:43:00,CHANGOMAS,Mujer,2,2,0,Millenials,familias,Lujan
+2716798,"1,04E+06",30/12/2021,20:04:00,CARREFOUR,Hombre,1,0,Perro,Millenials,solteros,La Plata
+2720296,"1,02E+08",30/12/2021,20:05:00,CHANGOMAS,Hombre,1,0,0,GeneraciónX,solteros,Cordoba
+2720746,1063632,30/12/2021,21:48:00,CARREFOUR,Hombre,2,0,Perro,GeneraciónX,parejas,Mar Del Plata
+2721148,"1,18E+06",30/12/2021,11:59:00,COTO,Mujer,2,3,Gato,Millenials,familias numerosas,Martinez
+2729347,"1,02E+08",30/12/2021,16:53:00,CARREFOUR,Hombre,1,0,0,Baby Boomers,solteros,Comodoro Rivadavia
+2735242,"1,02E+08",31/12/2021,13:40:00,CARREFOUR,Mujer,1,4,0,Millenials,solteros con hijos,Florida
+2736514,"1,06E+06",31/12/2021,13:32:00,COTO,Hombre,1,0,0,Millenials,solteros,Moron
+2740729,"1,12E+06",31/12/2021,12:21:00,COTO,Hombre,4,0,Perro,GeneraciónZ,3 o más adultos,Neuquen
+2744905,"1,02E+06",31/12/2021,17:52:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2756983,1081019,10/1/2022,10:13:00,CHANGOMAS,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2757601,1119163,31/12/2021,16:20:00,COTO,Mujer,2,2,Gato,Millenials,familias,Lanus
+2761621,"1,02E+08",2/1/2022,10:33:00,CARREFOUR,Hombre,3,1,Otros,Millenials,familias,Buenos Aires
+2764630,"1,02E+08",2/1/2022,11:50:00,CARREFOUR,Mujer,1,0,0,GeneraciónZ,solteros,Mendoza
+2779252,"1,02E+08",2/1/2022,21:28:00,CHANGOMAS,Mujer,2,1,Perro,Millenials,familias,San Carlos De Bariloche
+2779330,"1,02E+08",2/1/2022,21:28:00,CHANGOMAS,Mujer,2,1,Perro,Millenials,familias,San Carlos De Bariloche
+2782975,"1,12E+06",31/12/2021,14:27:00,WALMART,Hombre,1,0,0,Millenials,solteros,Buenos Aires
+2784217,1176444,2/1/2022,14:31:00,COTO,Hombre,1,0,0,GeneraciónZ,solteros,Villa Ballester
+2785480,"1,15E+06",2/1/2022,19:17:00,COTO,Hombre,2,0,0,GeneraciónZ,parejas,Ramos Mejia
+2787460,"1,02E+08",3/1/2022,10:44:00,CARREFOUR,Mujer,4,3,Gato,GeneraciónX,familias numerosas,Moreno
+2789029,"1,02E+08",3/1/2022,12:12:00,CARREFOUR,Mujer,1,0,0,GeneraciónX,solteros,Parana
+2792227,"1,02E+08",2/1/2022,19:54:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2793364,"1,02E+08",3/1/2012,14:25:00,COTO,Mujer,2,2,Gato,GeneraciónX,familias,Rosario
+2794432,1035608,2/1/2022,21:59:00,CHANGOMAS,No binarie,1,0,0,GeneraciónX,solteros,Comodoro Rivadavia
+2794522,"1,02E+08",2/1/2022,22:00:00,CHANGOMAS,Mujer,2,2,Perro,Millenials,familias,Santiago Del Estero
+2797867,"1,02E+08",3/1/2022,16:37:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2798524,"1,02E+08",13/1/2022,18:09:00,CARREFOUR,Hombre,3,1,Otros,Millenials,familias,Buenos Aires
+2799466,"1,10E+06",3/1/2022,18:43:00,CARREFOUR,Mujer,2,1,Otros,Millenials,familias,Rosario
+2802088,"1,02E+08",3/1/2022,20:10:00,CARREFOUR,Hombre,2,0,Gato,GeneraciónZ,parejas,Parana
+2812018,"1,19E+06",3/1/2022,16:30:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2816437,1019202,2/1/2022,14:33:00,CARREFOUR,Mujer,4,0,Gato,Millenials,3 o más adultos,San Miguel
+2820940,"1,06E+06",4/1/2022,14:55:00,CARREFOUR,Mujer,1,1,Perro,Millenials,solteros con hijos,Villa Ballester
+2822557,"1,03E+06",4/1/2022,16:06:00,COTO,Hombre,1,0,0,Millenials,solteros,Buenos Aires
+2827666,"1,07E+06",4/1/2022,19:28:00,COTO,Mujer,2,3,Perro,GeneraciónX,familias numerosas,Santa Clara Del Mar
+2832874,"1,08E+06",4/1/2022,21:48:00,CHANGOMAS,Mujer,2,0,Gato,Millenials,parejas,Salta
+2842711,"1,04E+06",5/1/2022,11:30:00,COTO,Mujer,1,1,Gato,Millenials,solteros con hijos,Buenos Aires
+2845699,"1,10E+06",5/1/2022,11:42:00,CARREFOUR,Hombre,3,0,Gato,GeneraciónZ,3 o más adultos,Nogoya
+2847037,"1,02E+08",5/1/2022,13:36:00,CARREFOUR,Hombre,2,1,Gato,Baby Boomers,familias,Merlo
+2849110,"1,07E+06",5/1/2022,13:57:00,CARREFOUR,Hombre,1,1,Gato,Millenials,solteros con hijos,Comodoro Rivadavia
+2849935,1047238,5/1/2022,15:21:00,CARREFOUR,Hombre,1,0,0,Baby Boomers,solteros,Buenos Aires
+2850340,"1,11E+06",5/1/2022,10:12:00,CHANGOMAS,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2852107,"1,12E+06",5/1/2022,16:32:00,CARREFOUR,Hombre,1,0,Perro,Baby Boomers,solteros,Buenos Aires
+2852404,"1,11E+06",5/1/2022,16:57:00,CHANGOMAS,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2854843,"1,02E+08",5/1/2022,18:36:00,CARREFOUR,Hombre,1,0,0,GeneraciónZ,solteros,Vicente Lopez
+2855125,"1,02E+08",5/1/2022,16:49:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,Chascomus
+2857771,"1,12E+06",5/1/2022,19:15:00,CARREFOUR,Mujer,2,0,Gato,GeneraciónZ,parejas,Timbo Viejo
+2858176,1055556,5/1/2022,20:20:00,CARREFOUR,Hombre,1,0,0,GeneraciónX,solteros,Buenos Aires
+2858236,"1,02E+08",5/1/2022,10:46:00,CARREFOUR,Hombre,1,0,0,Baby Boomers,solteros,Rio Cuarto
+2860624,"1,02E+08",5/1/2022,19:01:00,CARREFOUR,Mujer,6,3,Perro,GeneraciónX,otros,Balcarce
+2860825,1071425,5/1/2022,21:21:00,CARREFOUR,Mujer,2,0,0,Millenials,parejas,Pilar
+2861530,"1,02E+06",5/1/2022,21:47:00,CHANGOMAS,Mujer,2,0,Gato,GeneraciónX,parejas,General Roca
+2862166,1151411,5/1/2022,21:04:00,CARREFOUR,Mujer,1,0,Perro,Millenials,solteros,Esperanza
+2862613,"1,11E+06",5/1/2022,22:05:00,CARREFOUR,Mujer,0,0,0,GeneraciónZ,otros,Villa Nueva De Guaymallen
+2862628,"1,02E+08",9/1/2020,4:28:00,CHANGOMAS,Mujer,2,1,Otros,Millenials,familias,Maria Grande
+2862682,1104504,5/1/2022,21:01:00,CARREFOUR,Hombre,1,0,0,GeneraciónX,solteros,Buenos Aires
+2862691,"1,03E+06",5/1/2022,21:00:00,CARREFOUR,Mujer,3,0,Otros,Baby Boomers,3 o más adultos,Buenos Aires
+2863468,"1,05E+06",5/1/2022,21:46:00,CHANGOMAS,Mujer,3,1,Perro,Millenials,familias,San Miguel De Tucuman
+2864107,"1,15E+06",5/1/2022,22:14:00,CHANGOMAS,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2864944,"1,02E+08",5/1/2022,20:43:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2866504,"1,07E+06",4/1/2022,19:28:00,COTO,Mujer,2,3,Perro,GeneraciónX,familias numerosas,Santa Clara Del Mar
+2866531,"1,03E+06",6/1/2022,8:21:00,COTO,Mujer,1,1,0,GeneraciónX,solteros con hijos,Buenos Aires
+2866702,"1,02E+08",5/1/2022,19:57:00,CARREFOUR,Hombre,1,0,0,Millenials,solteros,Neuquen
+2867005,"1,02E+08",5/1/2022,18:58:00,COTO,Mujer,2,0,Otros,Millenials,parejas,Ramos Mejia
+2868475,"1,07E+06",6/1/2022,10:43:00,COTO,Mujer,2,3,Perro,GeneraciónX,familias numerosas,Santa Clara Del Mar
+2869393,"1,02E+08",2/1/2022,13:27:00,COTO,Mujer,5,6,Perro,GeneraciónX,familias numerosas,Tigre
+2870047,1043549,6/1/2022,10:15:00,COTO,Hombre,2,2,Gato,GeneraciónX,familias,Buenos Aires
+2871316,1120531,6/1/2022,0:29:00,CARREFOUR,Mujer,2,0,Perro,Baby Boomers,parejas,Jose Leon Suarez
+2871721,1056201,6/1/2022,12:27:00,CARREFOUR,Mujer,1,1,Perro,Millenials,solteros con hijos,Villa Ballester
+2873107,"1,02E+08",6/1/2022,13:24:00,CARREFOUR,Mujer,2,1,Otros,Millenials,familias,Rio Grande
+2873275,"1,03E+06",6/1/2022,12:40:00,CARREFOUR,Mujer,2,0,Gato,Millenials,parejas,Guernica
+2873941,"1,05E+06",6/1/2022,14:01:00,CARREFOUR,Hombre,1,0,Otros,Millenials,solteros,El Palomar
+2875918,"1,07E+06",16/1/2022,10:18:00,WALMART,Hombre,1,1,Gato,Millenials,solteros con hijos,Comodoro Rivadavia
+2876347,"1,03E+06",6/1/2022,15:30:00,CARREFOUR,Hombre,2,0,0,Millenials,parejas,Cordoba
+2876797,1149849,6/1/2022,15:31:00,COTO,Mujer,1,0,Perro,Millenials,solteros,Buenos Aires
+2878969,"1,09E+06",6/1/2022,16:57:00,CARREFOUR,Mujer,1,0,Perro,GeneraciónX,solteros,Villa Mitre
+2879032,"1,10E+06",6/1/2022,17:48:00,CHANGOMAS,Mujer,4,0,Gato,GeneraciónX,3 o más adultos,Villa Nueva De Guaymallen
+2879092,"1,02E+08",6/1/2022,10:15:00,CARREFOUR,Mujer,4,0,Gato,GeneraciónX,3 o más adultos,Tandil
+2879788,"1,02E+08",5/1/2022,19:03:00,CARREFOUR,Hombre,1,0,0,GeneraciónX,solteros,Buenos Aires
+2881486,1157036,6/1/2022,18:55:00,CARREFOUR,Mujer,5,0,Perro,GeneraciónZ,3 o más adultos,Belen De Escobar
+2881564,"1,02E+08",6/1/2022,18:59:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,Parana
+2884333,"1,02E+08",6/1/2022,20:29:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,Arenales
+2884618,"1,09E+06",6/1/2022,3:30:00,CHANGOMAS,Mujer,4,1,Perro,GeneraciónX,familias,Rio Cuarto
+2885194,"1,15E+06",16/1/2022,8:30:00,CHANGOMAS,Mujer,4,0,0,GeneraciónX,3 o más adultos,Isidro Casanova
+2885224,"1,02E+08",5/1/2022,18:25:00,CARREFOUR,Hombre,2,2,Perro,GeneraciónX,familias,Buenos Aires
+2885428,"1,02E+08",6/1/2022,20:26:00,CARREFOUR,Mujer,2,0,Perro,GeneraciónZ,parejas,Buenos Aires
+2886718,"1,16E+06",6/1/2022,20:17:00,WALMART,Hombre,1,0,0,GeneraciónX,solteros,Ciudad Evita
+2888839,"1,02E+08",6/1/2022,12:46:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2889988,"1,02E+08",4/1/2022,21:57:00,CHANGOMAS,Hombre,2,0,Gato,Millenials,parejas,Resistencia
+2890960,"1,03E+08",6/1/2022,10:01:00,COTO,Mujer,2,0,0,Baby Boomers,parejas,Buenos Aires
+2894695,"1,02E+08",7/1/2022,11:42:00,CARREFOUR,Hombre,1,0,Gato,Millenials,solteros,Lanus
+2895853,"1,02E+08",7/1/2022,12:27:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2896315,"1,02E+08",6/1/2022,21:59:00,CARREFOUR,Mujer,2,0,Perro,Millenials,parejas,Buenos Aires
+2898703,"1,09E+06",6/1/2022,14:21:00,CHANGOMAS,Hombre,2,0,Gato,Millenials,parejas,Villa Hipodromo
+2898835,"1,13E+06",7/1/2022,14:13:00,CARREFOUR,Mujer,1,0,0,Baby Boomers,solteros,Santa Rosa De Calamuchita
+2899525,1173357,7/1/2022,11:25:00,CHANGOMAS,Hombre,2,2,Gato,Millenials,familias,Ramos Mejia
+2899984,"1,16E+06",7/1/2022,14:24:00,COTO,Mujer,2,1,Gato,Millenials,familias,Buenos Aires
+2900344,"1,16E+06",6/1/2022,14:23:00,CHANGOMAS,Mujer,2,0,Perro,Baby Boomers,parejas,Lomas De Zamora
+2900599,"1,02E+06",7/1/2022,15:19:00,COTO,Mujer,1,0,0,GeneraciónZ,solteros,Buenos Aires
+2900662,"1,02E+08",7/1/2022,15:16:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2903581,"1,02E+08",7/1/2022,17:50:00,CHANGOMAS,Hombre,2,0,0,Otros,parejas,San Miguel
+2903641,"1,02E+08",6/1/2022,8:42:00,COTO,Hombre,2,2,Perro,Millenials,familias,Buenos Aires
+2904145,"1,02E+08",5/1/2022,22:14:00,CARREFOUR,Mujer,3,0,0,Millenials,3 o más adultos,Buenos Aires
+2905060,"1,05E+06",7/1/2022,18:23:00,CHANGOMAS,Mujer,3,1,Perro,Millenials,familias,San Miguel De Tucuman
+2906461,"1,02E+08",7/1/2022,18:40:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2906596,1048007,7/1/2022,19:31:00,CARREFOUR,Mujer,1,0,0,Baby Boomers,solteros,Buenos Aires
+2906983,"1,05E+06",7/1/2022,16:32:00,COTO,Hombre,1,2,0,Millenials,solteros con hijos,Buenos Aires
+2907034,1029919,7/1/2022,19:03:00,CHANGOMAS,Hombre,5,0,Perro,GeneraciónZ,3 o más adultos,Salta
+2907814,"1,02E+08",7/1/2022,8:30:00,CHANGOMAS,Hombre,2,0,Perro,Millenials,parejas,General Roca
+2907823,"1,03E+08",7/1/2022,20:02:00,CARREFOUR,Mujer,2,2,Perro,GeneraciónX,familias,Ezeiza
+2908495,"1,02E+08",7/1/2022,20:43:00,CHANGOMAS,Hombre,2,1,Perro,Millenials,familias,Canadita Alegre
+2908927,"1,02E+08",7/1/2022,20:13:00,COTO,Hombre,2,0,0,GeneraciónZ,parejas,Buenos Aires
+2909572,"1,12E+06",7/1/2022,21:09:00,CHANGOMAS,Mujer,4,0,Perro,Baby Boomers,3 o más adultos,Corrientes
+2909941,"1,17E+06",6/1/2022,20:51:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2911777,"1,02E+08",2/1/2022,12:11:00,CARREFOUR,Mujer,2,2,Perro,Millenials,familias,Ituzaingo
+2912185,"1,10E+06",7/1/2022,21:08:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2918089,"1,02E+08",8/1/2022,11:54:00,CHANGOMAS,Mujer,2,0,0,Millenials,parejas,Santa Fe
+2919664,"1,02E+08",8/1/2022,12:14:00,CARREFOUR,Mujer,3,3,Perro,GeneraciónX,familias numerosas,Villa Ballester
+2921251,"1,03E+06",8/1/2022,13:22:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2921452,"1,02E+08",8/1/2022,0:14:00,CARREFOUR,Mujer,1,0,0,GeneraciónX,solteros,Rosario
+2925088,"1,05E+06",8/1/2022,15:56:00,CARREFOUR,Hombre,1,0,Otros,Millenials,solteros,El Palomar
+2925925,"1,06E+06",8/1/2022,16:10:00,CHANGOMAS,Hombre,3,0,Gato,Millenials,3 o más adultos,Buenos Aires
+2926105,"1,02E+08",5/1/2022,19:59:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,Lomas De Zamora
+2926450,"1,02E+08",8/1/2022,15:38:00,WALMART,Mujer,1,0,Perro,GeneraciónZ,solteros,Bahia Blanca
+2926537,"1,18E+06",7/1/2022,12:07:00,COTO,Mujer,2,3,Gato,Millenials,familias numerosas,Martinez
+2926984,"1,03E+08",7/1/2022,15:26:00,COTO,Mujer,3,0,Gato,GeneraciónZ,3 o más adultos,Buenos Aires
+2928313,1120716,8/1/2022,17:09:00,WALMART,Hombre,4,0,Perro,GeneraciónZ,3 o más adultos,Neuquen
+2928451,1172239,8/1/2022,17:11:00,WALMART,Hombre,4,0,Perro,Baby Boomers,3 o más adultos,Neuquen
+2928628,"1,04E+06",8/1/2022,18:48:00,COTO,Hombre,2,0,Perro,Millenials,parejas,Ramos Mejia
+2929675,"1,02E+08",8/1/2022,18:54:00,CARREFOUR,Hombre,2,0,Perro,Millenials,parejas,Rada Tilly
+2933041,1032336,8/1/2022,21:59:00,CARREFOUR,Hombre,2,2,Perro,GeneraciónX,familias,Buenos Aires
+2935918,"1,02E+08",6/1/2022,15:31:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2937229,1107792,8/1/2022,11:08:00,COTO,Mujer,1,0,Otros,Baby Boomers,solteros,Buenos Aires
+2939413,"1,02E+08",9/1/2022,11:11:00,COTO,Hombre,4,0,0,Baby Boomers,3 o más adultos,Buenos Aires
+2939983,1035138,8/1/2022,18:48:00,COTO,Hombre,2,0,Perro,Millenials,parejas,Ramos Mejia
+2940337,1118806,9/1/2022,12:12:00,CHANGOMAS,Hombre,1,0,0,GeneraciónX,solteros,Sarmiento
+2940751,"1,03E+08",9/1/2022,9:48:00,CARREFOUR,Hombre,2,2,Gato,Millenials,familias,Buenos Aires
+2941366,"1,02E+08",6/1/2022,21:13:00,CHANGOMAS,Desconocido,0,0,0,Otros,otros,Cordoba
+2941948,1030029,9/1/2022,12:52:00,CHANGOMAS,Hombre,2,0,Perro,GeneraciónZ,parejas,Corrientes
+2942347,"1,03E+08",9/1/2022,14:39:00,CARREFOUR,Mujer,2,0,0,Millenials,parejas,Buenos Aires
+2944162,"1,08E+06",9/1/2022,15:49:00,CARREFOUR,Hombre,2,1,Otros,Millenials,familias,Ciudadela
+2944726,"1,12E+06",9/1/2022,15:45:00,CARREFOUR,Mujer,2,1,Otros,Millenials,familias,Ciudadela
+2945968,"1,11E+06",9/1/2022,18:08:00,COTO,Mujer,2,0,Gato,Millenials,parejas,Villa Santos Tesei
+2947138,"1,02E+08",9/1/2022,19:08:00,COTO,Hombre,3,1,Perro,Millenials,familias,Merlo
+2947441,"1,05E+06",9/1/2022,19:22:00,COTO,Mujer,1,0,Gato,Millenials,solteros,Buenos Aires
+2947969,"1,02E+08",9/1/2022,19:59:00,COTO,Hombre,3,1,Perro,Millenials,familias,Merlo
+2948326,1076526,9/1/2022,20:04:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,Ushuaia
+2948557,"1,03E+08",9/1/2022,14:12:00,COTO,Mujer,2,0,0,Baby Boomers,parejas,Tablada
+2949481,"1,02E+08",9/1/2022,21:15:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,Arenales
+2949988,"1,02E+08",9/1/2022,21:11:00,CARREFOUR,Mujer,2,2,Perro,Millenials,familias,Castelar
+2950681,1080115,9/1/2022,21:38:00,CARREFOUR,Mujer,2,0,Gato,Millenials,parejas,Buenos Aires
+2952631,1086880,9/1/2022,20:43:00,COTO,Hombre,1,0,0,Millenials,solteros,Buenos Aires
+2954209,1065261,8/1/2022,21:45:00,CARREFOUR,Mujer,2,0,Gato,Millenials,parejas,Buenos Aires
+2954473,"1,02E+08",10/1/2022,8:43:00,COTO,Hombre,1,2,Perro,GeneraciónX,solteros con hijos,Rosario
+2956819,"1,04E+06",10/1/2022,11:04:00,CHANGOMAS,Hombre,4,1,Perro,Millenials,familias,Mendoza
+2958013,"1,05E+06",11/1/2022,10:08:00,COTO,Hombre,2,3,Perro,Millenials,familias numerosas,Merlo
+2958913,"1,02E+08",10/1/2022,12:24:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,Lomas De Zamora
+2959552,"1,03E+08",6/1/2022,12:55:00,CARREFOUR,Mujer,1,0,Perro,Millenials,solteros,Llavallol
+2960131,"1,11E+06",10/1/2022,12:48:00,CARREFOUR,Hombre,4,0,Perro,Millenials,3 o más adultos,Salta
+2961754,"1,05E+06",10/1/2022,12:02:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+2961793,"1,02E+08",10/1/2022,14:31:00,CARREFOUR,Mujer,2,2,Gato,GeneraciónZ,familias,Buenos Aires
+2962318,"1,15E+06",10/1/2022,12:20:00,CARREFOUR,Hombre,2,0,Perro,Millenials,parejas,Salta
+2963683,1154382,10/1/2022,14:57:00,CARREFOUR,Mujer,2,0,Perro,GeneraciónZ,parejas,Salta
+2964724,"1,17E+06",10/1/2022,16:28:00,CARREFOUR,Hombre,1,0,Gato,GeneraciónX,solteros,Mar De Ajo
+2964856,"1,02E+08",10/1/2022,16:30:00,CARREFOUR,Hombre,2,2,Perro,Millenials,familias,Caseros
+2966623,"1,04E+06",7/1/2022,10:37:00,CHANGOMAS,Mujer,2,3,Perro,GeneraciónX,familias numerosas,Corrientes
+2967547,"1,03E+08",10/1/2022,16:46:00,COTO,Mujer,2,0,Gato,Millenials,parejas,Lanus
+2970262,"1,04E+06",10/1/2022,19:12:00,COTO,Hombre,1,0,0,GeneraciónX,solteros,Buenos Aires
+2971588,"1,02E+08",10/1/2022,20:21:00,CARREFOUR,Mujer,1,0,0,Millenials,solteros,Arenales
+2972479,1019362,10/1/2022,8:30:00,CHANGOMAS,Mujer,1,0,0,Millenials,solteros,Agrelo
+2974081,1043359,10/1/2022,20:40:00,COTO,Mujer,2,0,Otros,GeneraciónX,parejas,Buenos Aires
+2979025,1032622,10/1/2022,20:10:00,WALMART,Mujer,5,0,Perro,GeneraciónZ,3 o más adultos,Villa Bosch
+2979214,1107062,11/1/2022,9:07:00,CARREFOUR,Mujer,2,0,Perro,Millenials,parejas,Avellaneda
+2979796,"1,02E+08",11/1/2022,9:58:00,CARREFOUR,Mujer,1,0,Gato,Millenials,solteros,Buenos Aires
+2979865,"1,03E+06",11/1/2022,10:07:00,CHANGOMAS,Hombre,2,0,Perro,GeneraciónZ,parejas,Cordoba
+2980591,"1,02E+08",11/1/2022,9:52:00,CARREFOUR,Hombre,1,0,Gato,Millenials,solteros,Lanus
+2980723,"1,02E+08",11/1/2022,9:32:00,COTO,Mujer,1,0,Gato,Millenials,solteros,Wilde
+2981986,"1,14E+06",11/1/2022,11:24:00,CARREFOUR,Hombre,2,0,0,Millenials,parejas,Parana
+2982640,1174082,31/3/2012,3:53:00,COTO,Mujer,2,3,Perro,Millenials,familias numerosas,Garin
+2984482,"1,06E+06",11/1/2022,13:22:00,CHANGOMAS,Hombre,3,0,Perro,Millenials,3 o más adultos,Viedma
+2989036,"1,03E+08",15/1/2022,22:12:00,CHANGOMAS,Hombre,2,2,Otros,Millenials,familias,Banda Del Rio Sali
+2989549,"1,02E+08",3/10/2001,16:22:00,COTO,Mujer,2,0,Gato,GeneraciónZ,parejas,Caseros
+2992291,"1,03E+08",11/1/2022,19:18:00,CARREFOUR,Hombre,2,0,Otros,Millenials,parejas,San Miguel De Tucuman
+2992423,"1,12E+06",11/1/2022,19:12:00,COTO,Hombre,1,0,Gato,Millenials,solteros,Barcala
+2992675,"1,10E+06",11/1/2022,19:12:00,COTO,Mujer,1,0,Perro,Millenials,solteros,Parana
+2993344,"1,05E+06",11/1/2022,19:38:00,COTO,Hombre,2,0,0,Millenials,parejas,Victoria
+2994223,"1,02E+08",21/1/2022,9:29:00,CHANGOMAS,Mujer,2,0,0,GeneraciónX,parejas,Manzone
+2994790,"1,02E+08",11/1/2022,20:30:00,COTO,Hombre,2,1,Gato,Baby Boomers,familias,Merlo
+2995441,1144699,11/1/2022,21:16:00,CARREFOUR,Mujer,2,0,Gato,GeneraciónZ,parejas,San Andres De Giles
+2996560,"1,17E+06",11/1/2022,0:00:00,COTO,Hombre,4,0,Gato,Millenials,3 o más adultos,Buenos Aires
+2997169,"1,17E+06",11/1/2022,20:55:00,COTO,Hombre,3,0,Gato,Otros,3 o más adultos,Buenos Aires
+2998393,"1,07E+06",11/1/2022,21:19:00,COTO,Hombre,2,0,Perro,Millenials,parejas,Buenos Aires
+3000295,"1,10E+06",16/1/2022,10:31:00,CARREFOUR,Hombre,1,0,0,GeneraciónX,solteros,Resistencia
+3000754,"1,02E+08",11/1/2022,21:22:00,CARREFOUR,Mujer,5,0,Perro,GeneraciónX,3 o más adultos,Parana
+3002161,"1,02E+08",12/1/2022,9:19:00,CARREFOUR,Mujer,2,0,Gato,GeneraciónX,parejas,Buenos Aires
+3003892,"1,02E+08",12/1/2022,11:37:00,COTO,Mujer,1,0,0,Baby Boomers,solteros,Banfield
+3005323,"1,02E+08",10/1/2022,17:19:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+3005587,1048196,12/1/2022,12:23:00,CARREFOUR,Hombre,1,0,0,Baby Boomers,solteros,Buenos Aires
+3006646,"1,03E+08",12/1/2022,12:08:00,CARREFOUR,Hombre,2,0,Gato,GeneraciónZ,parejas,San Salvador De Jujuy
+3009373,"1,02E+08",12/1/2022,11:31:00,CARREFOUR,Hombre,3,1,Otros,GeneraciónX,familias,Jose Leon Suarez
+3009529,1089638,12/1/2022,15:10:00,CARREFOUR,Hombre,1,0,Perro,GeneraciónZ,solteros,Lomas De Zamora
+3010759,"1,02E+08",12/1/2022,16:08:00,CARREFOUR,Mujer,1,0,0,GeneraciónZ,solteros,Campana
+3010816,"1,02E+08",12/1/2022,15:21:00,CHANGOMAS,Mujer,2,2,Perro,Millenials,familias,Santiago Del Estero
+3012709,"1,02E+08",12/1/2022,17:24:00,COTO,Hombre,2,1,0,GeneraciónX,familias,Buenos Aires
+3012907,"1,02E+08",12/1/2022,17:56:00,CARREFOUR,Hombre,2,1,Perro,Millenials,familias,Quilmes
+3013807,"1,02E+08",12/1/2022,17:40:00,CHANGOMAS,Mujer,3,0,0,Baby Boomers,3 o más adultos,Mendoza
+3014254,"1,04E+06",12/1/2022,18:14:00,CARREFOUR,Hombre,3,0,0,Millenials,3 o más adultos,Villa Ballester
+3015277,"1,02E+08",12/1/2022,18:38:00,CARREFOUR,Mujer,2,2,0,GeneraciónZ,familias,Buenos Aires
+3015415,"1,16E+06",12/1/2022,17:33:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+3016729,"1,12E+06",12/1/2022,19:25:00,CARREFOUR,Mujer,2,0,Gato,GeneraciónZ,parejas,Timbo Viejo
+3016747,1171203,12/1/2022,17:51:00,CHANGOMAS,Hombre,1,0,0,GeneraciónX,solteros,Cipolletti
+3017119,"1,03E+08",12/1/2022,20:16:00,CARREFOUR,Mujer,2,2,0,Millenials,familias,Canadita Alegre
+3017341,"1,03E+08",12/1/2022,20:04:00,COTO,Mujer,2,0,0,Baby Boomers,parejas,Tablada
+3019996,"1,02E+08",12/1/2022,21:13:00,CARREFOUR,Mujer,1,0,Perro,GeneraciónZ,solteros,Barrio Parque Leloir
+3020350,"1,12E+06",12/1/2022,21:53:00,CHANGOMAS,Hombre,4,0,Otros,GeneraciónX,3 o más adultos,Posadas
+3020353,"1,02E+08",12/1/2022,3:30:00,CHANGOMAS,Hombre,2,1,Perro,Millenials,familias,Wilde
+3020518,"1,05E+06",12/1/2022,21:51:00,CHANGOMAS,Mujer,4,0,Perro,GeneraciónX,3 o más adultos,Corrientes
+3020608,1147557,12/1/2022,21:51:00,COTO,Mujer,2,0,Perro,Millenials,parejas,Monte Grande
+3020821,"1,02E+08",12/1/2022,13:18:00,COTO,Mujer,2,3,Perro,Baby Boomers,familias numerosas,Capitan Bermudez
+3020968,"1,02E+08",12/1/2022,21:27:00,CARREFOUR,Hombre,2,0,0,Millenials,parejas,Banfield
+3023128,1107898,12/1/2022,22:31:00,WALMART,Mujer,1,0,Perro,GeneraciónZ,solteros,City Bell
+3025399,"1,07E+06",12/1/2022,20:50:00,COTO,Mujer,5,0,Perro,GeneraciónX,3 o más adultos,Banfield
+3025411,"1,02E+08",13/1/2022,8:43:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+3026122,"1,18E+06",13/1/2022,9:35:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+3028825,"1,14E+06",13/1/2022,13:26:00,CARREFOUR,Mujer,5,0,Gato,GeneraciónZ,3 o más adultos,San Luis
+3028918,1142509,13/1/2022,13:29:00,CARREFOUR,Mujer,5,0,Perro,GeneraciónZ,3 o más adultos,San Luis
+3030766,"1,17E+06",13/1/2022,14:45:00,CARREFOUR,Mujer,2,0,Perro,Millenials,parejas,Villa Santos Tesei
+3031852,"1,02E+08",22/1/2022,9:31:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+3034261,"1,18E+06",13/1/2022,17:20:00,CARREFOUR,Mujer,3,0,Perro,GeneraciónX,3 o más adultos,Mendoza
+3035608,"1,03E+08",13/1/2022,18:24:00,CARREFOUR,Hombre,1,0,0,Millenials,solteros,Buenos Aires
+3041305,"1,02E+08",13/1/2022,21:53:00,COTO,Hombre,2,0,Perro,Millenials,parejas,Luis Guillon
+3043786,"1,02E+08",10/1/2022,21:09:00,CARREFOUR,Mujer,1,0,0,Baby Boomers,solteros,Buenos Aires
+3045455,"1,02E+08",14/1/2022,9:54:00,COTO,Mujer,2,1,Otros,GeneraciónX,familias,Buenos Aires
+3045722,"1,02E+08",14/1/2022,11:02:00,CARREFOUR,Mujer,1,0,Gato,Millenials,solteros,Buenos Aires
+3046304,1183191,14/1/2022,10:41:00,COTO,Mujer,3,0,Gato,GeneraciónX,3 o más adultos,Buenos Aires
+3046424,"1,02E+08",14/1/2022,10:49:00,CARREFOUR,Mujer,2,3,Gato,Millenials,familias numerosas,Rio Cuarto
+3046838,"1,03E+08",14/1/2022,11:01:00,COTO,Mujer,1,0,Perro,Millenials,solteros,Haedo
+3047792,"1,02E+08",14/1/2022,11:59:00,CARREFOUR,Mujer,3,0,Perro,Millenials,3 o más adultos,San Antonio De Padua
+3048854,"1,02E+08",10/1/2022,12:12:00,COTO,Hombre,2,0,0,GeneraciónX,parejas,Buenos Aires
+3050513,1166625,14/1/2022,14:32:00,CHANGOMAS,Hombre,1,0,0,Millenials,solteros,Carbometal
+3054413,"1,02E+08",14/1/2022,17:52:00,COTO,Mujer,3,0,0,Millenials,3 o más adultos,Buenos Aires
+3054638,"1,15E+06",14/1/2022,17:16:00,COTO,Hombre,2,0,0,Millenials,parejas,Rosario
+3055868,"1,11E+06",14/1/2022,16:59:00,COTO,Mujer,2,0,0,Millenials,parejas,Buenos Aires
+3055934,"1,08E+06",12/1/2022,20:28:00,CHANGOMAS,Hombre,3,0,Gato,Millenials,3 o más adultos,Mota Botello
+3056006,"1,16E+06",14/1/2022,16:57:00,COTO,Hombre,4,0,0,Millenials,3 o más adultos,Buenos Aires
+3057911,1186958,14/1/2022,19:14:00,WALMART,Mujer,4,0,0,GeneraciónZ,3 o más adultos,Buenos Aires
+3058043,"1,15E+06",14/1/2022,11:04:00,CHANGOMAS,Mujer,4,0,0,GeneraciónX,3 o más adultos,Isidro Casanova
+3058199,"1,02E+08",14/1/2022,20:21:00,COTO,Mujer,1,0,0,Millenials,solteros,Buenos Aires
+3059345,1154861,14/1/2022,20:21:00,CARREFOUR,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+3059543,"1,03E+06",14/1/2022,21:46:00,CHANGOMAS,Hombre,2,0,0,Millenials,parejas,Cordoba
+3059774,"1,12E+06",14/1/2022,18:55:00,CHANGOMAS,Mujer,2,3,0,Millenials,familias numerosas,La Rioja
+3065717,1167561,15/1/2022,12:18:00,CHANGOMAS,Hombre,1,0,0,GeneraciónZ,solteros,Santiago Del Estero
+3065858,"1,02E+08",15/1/2022,11:41:00,CARREFOUR,Mujer,2,0,Perro,GeneraciónZ,parejas,Buenos Aires
+3069272,1172239,15/1/2022,15:03:00,COTO,Hombre,4,0,Perro,Baby Boomers,3 o más adultos,Neuquen
+3069941,"1,02E+08",15/1/2022,16:13:00,CARREFOUR,Mujer,1,1,Perro,GeneraciónZ,solteros con hijos,La Plata
+3072548,"1,02E+08",15/1/2022,18:38:00,WALMART,Mujer,2,2,Perro,GeneraciónX,familias,Hurlingham
+3073898,"1,03E+08",15/1/2022,18:57:00,COTO,Mujer,3,0,Gato,GeneraciónZ,3 o más adultos,Buenos Aires
+3074147,"1,02E+08",15/1/2022,19:27:00,COTO,Mujer,2,2,Perro,Millenials,familias,Castelar
+3075398,"1,02E+08",10/1/2022,21:36:00,COTO,Mujer,2,0,Perro,Millenials,parejas,Buenos Aires
+3075434,"1,02E+08",12/1/2022,21:18:00,COTO,Hombre,2,0,0,GeneraciónX,parejas,San Justo
+3076967,"1,11E+06",15/1/2022,21:28:00,CHANGOMAS,Mujer,4,0,Perro,Millenials,3 o más adultos,Santo Domingo
+3077060,"1,02E+08",15/1/2022,21:57:00,COTO,Hombre,2,0,0,Baby Boomers,parejas,Tigre
+3078209,"1,02E+08",15/1/2022,12:21:00,CARREFOUR,Hombre,2,1,Gato,Baby Boomers,familias,Merlo
+3079700,"1,02E+08",12/1/2022,8:30:00,CHANGOMAS,Mujer,1,3,0,Millenials,solteros con hijos,Moreno
+3080945,"1,09E+06",16/1/2022,11:42:00,COTO,Hombre,1,0,0,Millenials,solteros,Buenos Aires
+3081284,1022919,16/1/2022,12:38:00,CARREFOUR,Mujer,2,0,Perro,GeneraciónX,parejas,Longchamps
+3082826,"1,02E+08",16/1/2022,14:23:00,COTO,Mujer,4,0,0,GeneraciónZ,3 o más adultos,Moron
+3083546,"1,02E+08",16/1/2022,14:45:00,COTO,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+3085127,"1,10E+06",16/1/2022,17:03:00,CHANGOMAS,sin info,sin info,sin info,sin info,sin info,sin info,sin info
+3085781,1161629,16/1/2022,17:39:00,CARREFOUR,Hombre,1,0,0,Millenials,solteros,Avellaneda
+3087839,"1,14E+06",26/1/2022,18:42:00,CHANGOMAS,Hombre,1,0,Perro,Millenials,solteros,Gregorio De Laferrere
+3089150,"1,02E+08",16/1/2012,13:16:00,COTO,Mujer,1,1,0,Millenials,solteros con hijos,Plottier
+3092141,"1,02E+08",16/1/2022,19:54:00,COTO,Mujer,1,0,0,Baby Boomers,solteros,Los Polvorines
+3092675,"1,13E+06",16/1/2022,8:30:00,CHANGOMAS,Mujer,1,0,0,Baby Boomers,solteros,Angel Gallardo
+3094208,"1,02E+08",16/1/2022,14:31:00,COTO,Mujer,2,0,Perro,Millenials,parejas,Serodino
+3096092,"1,02E+08",17/1/2022,10:35:00,COTO,Mujer,2,1,Otros,GeneraciónX,familias,Buenos Aires
+3102338,"1,02E+08",17/1/2022,13:40:00,COTO,Hombre,1,2,Perro,GeneraciónX,solteros con hijos,Lomas Del Mirador
+3104771,"1,02E+08",17/1/2022,17:06:00,COTO,Mujer,2,0,0,GeneraciónX,parejas,Buenos Aires
+3106223,"1,05E+06",17/1/2022,19:18:00,COTO,Hombre,1,0,Perro,Millenials,solteros,Tigre
+3109190,1081717,17/1/2022,20:05:00,CARREFOUR,Mujer,4,1,Otros,GeneraciónX,familias,Tablada
+3112712,"1,11E+06",18/1/2022,9:05:00,CARREFOUR,Mujer,2,0,Perro,Millenials,parejas,Avellaneda
